@@ -52,5 +52,4 @@ The Emotion-Based Song Recommendation System is a project that recommends songs 
 - Integrate Spotify API.
 - Provide better personalized recommendations.
 
-## 👩‍💻 Author
-Your Name
+Shreya Mishra 
