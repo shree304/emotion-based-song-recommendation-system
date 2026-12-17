@@ -1,0 +1,15 @@
+{
+    "venvPath": ".",
+    "venv": ".venv313",
+    "include": ["."],
+    "extraPaths": ["."],
+    "typeCheckingMode": "off",
+    "reportMissingImports": false,
+    "reportMissingTypeStubs": false,
+    "reportAttributeAccessIssue": false,
+    "reportUnknownMemberType": false,
+    "reportUnknownVariableType": false,
+    "reportGeneralTypeIssues": false,
+    "reportOptionalMemberAccess": false,
+    "reportPrivateImportUsage": false
+}
